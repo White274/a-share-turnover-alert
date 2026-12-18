@@ -1,0 +1,19 @@
+{
+  "trade_date": "2026-12-18",
+  "target_time": "10:15",
+  "generated_at": "2026-12-18T14:46:07.208515+08:00",
+  "shanghai_amount_yi": "2375.71",
+  "shenzhen_amount_yi": "3017.15",
+  "total_amount_yi": "5392.86",
+  "previous_day": "2026-12-17",
+  "previous_day_total_yi": "5493.21",
+  "previous_day_change_amount_yi": "-100.35",
+  "previous_day_change_pct": "-1.83",
+  "five_day_average_yi": "5724.76",
+  "five_day_change_amount_yi": "-331.90",
+  "five_day_change_pct": "-5.80",
+  "classification": "温和缩量",
+  "history_sample_count": 5,
+  "status": "success",
+  "source": "Eastmoney 5-minute index K-line JSON"
+}
